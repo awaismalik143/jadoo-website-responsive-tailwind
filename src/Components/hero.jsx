@@ -24,14 +24,20 @@ export default function Hero() {
         </div>
 
         {/* Text Content */}
-        <div className="w-full  mt-10 md:mt-0 text-center md:text-left  md:w-[380px] xl:w-[550px]  space-y-4">
+        <div className="w-full  mt-10 md:mt-0 text-center md:text-left  md:w-[360px] xl:w-[550px]  space-y-4">
           <p className="text-[#DF6951] text-lg font-bold">
             Best Destinations around the world
           </p>
 
-          <h1 className="text-4xl md:text-[43px] lg:text-5xl xl:text-7xl font-extrabold leading-snug text-[#181E4B]">
+
+          <div className='relative w-auto '>
+
+          <h1 className="text-5xl   md:text-5xl z-10 lg:text-5xl xl:text-7xl font-extrabold leading-snug text-[#181E4B]">
             Travel, enjoy and live a new and full life
           </h1>
+          <img className='absolute top-[47px] xl:top-[70px] right-[-50px] -z-10  w-[300px]  sm:w-[400px]' src="https://themewagon.github.io/jadoo/v1.0.0/assets/img/hero/shape.svg" alt="" />
+          </div>
+
 
           <p className="text-[#5E6282] text-base md:text-lg max-w-md mx-auto md:mx-0">
             Built Wicket longer admire do barton vanity itself do in it.
